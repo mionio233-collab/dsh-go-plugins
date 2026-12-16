@@ -6,36 +6,125 @@
       "name": "小鲸鱼余额挂件",
       "version": 1,
       "author": "MeteorNOX / contributors",
-      "description": "DeepSeek Balance Whale Widget 手机适配版。原版鲸鱼娘、点击弹性反馈、拖动贴边与左侧翻转；读取手机配置的官方 DeepSeek API 余额，前台每分钟刷新。未移植桌面账本、逐轮费用、音效及自定义泡泡编辑器。",
-      "url": "https://raw.githubusercontent.com/mionio233-collab/dsh-go-plugins/baee372fefb8957c4264fa9326db24c090f8ea4a/plugins/balance-whale.dshgo.json",
-      "sha256": "05d309d4e54adb5a5cae71a3e34131004ed3ec91cfa083ae694be15431c7e162"
+      "description": "DeepSeek Balance Whale Widget 手机适配版。保留原版鲸鱼娘、点击反馈、拖动贴边与翻转；支持本机逐轮用量与费用估算、预算、余额观测账本、导出及官方 DeepSeek 余额刷新。",
+      "url": "https://raw.githubusercontent.com/mionio233-collab/dsh-go-plugins/refs/heads/main/plugins/balance-whale.dshgo.json",
+      "sha256": "d11bb3481478f520c85f2c82a6a6d3b6cd47c7cf0d64da19e25348c5483accba",
+      "categories": [
+        "pet"
+      ]
+    },
+    {
+      "id": "community.beauticode",
+      "name": "beautiCode · Internal / Infernal",
+      "version": 1,
+      "author": "starsstreaming / beautiCode contributors",
+      "description": "保留 Internal 与 Infernal 的日/夜背景及动态雨层，并提供手机端视频、GIF、动态 WebP 和 Web 壁纸导入。不会执行桌面 CDP 注入。",
+      "url": "https://raw.githubusercontent.com/mionio233-collab/dsh-go-plugins/refs/heads/main/plugins/beauticode.dshgo.json",
+      "sha256": "47cff52648656b24bc43e2c9c60d1907d8b462892248aec61353d44e7810ab5a",
+      "categories": [
+        "background",
+        "theme"
+      ]
+    },
+    {
+      "id": "go.official.rice.thinking",
+      "name": "蓝色大肥鱼干饭中",
+      "version": 6,
+      "author": "DSHarness Go",
+      "description": "使用用户提供视频的158帧吃饭动作，保留约24fps和原始节奏；末尾追加首帧，共159帧、约6.62秒循环。固定裁切与缩放，透明背景，保留实时用时与深蓝文字扫描。停用后恢复默认尾巴。",
+      "url": "https://raw.githubusercontent.com/mionio233-collab/dsh-go-plugins/refs/heads/main/plugins/blue-fat-fish-rice.dshgo.json",
+      "sha256": "fac024a16604c50cf7ec835525de388be59ab6cfab82597e6c8f5eed340d4b61",
+      "categories": [
+        "thinking"
+      ]
+    },
+    {
+      "id": "community.deep.whale.maid",
+      "name": "深海女仆工坊",
+      "version": 1,
+      "author": "Small-tailqwq / 上善 / ZipZipPipe",
+      "description": "保留深海女仆工坊的日/夜场景与金色强调，加入深海气泡动态层。支持导入自己的动态媒体；美术素材按原项目 CC BY-NC-SA 4.0 非商业条款分发。",
+      "url": "https://raw.githubusercontent.com/mionio233-collab/dsh-go-plugins/refs/heads/main/plugins/deep-whale-maid.dshgo.json",
+      "sha256": "75d90c39ffa53090df90786a497083a8d032f6f4c4cf6c0c3f2d0d87c57da81d",
+      "categories": [
+        "background",
+        "theme"
+      ]
+    },
+    {
+      "id": "community.deep.whale.orca",
+      "name": "虎鲸链路 · ORCA LINK",
+      "version": 1,
+      "author": "Small-tailqwq / 上善",
+      "description": "保留虎鲸链路亮色机能与暗色治愈场景，加入扫描光和动态媒体入口。支持 MP4、动态图片与 Web 壁纸；美术素材沿用原项目 CC BY-NC-SA 4.0。",
+      "url": "https://raw.githubusercontent.com/mionio233-collab/dsh-go-plugins/refs/heads/main/plugins/deep-whale-orca.dshgo.json",
+      "sha256": "13f94eb6fe1fff008cc5fea74ea5c78429dda9e4914e0233c6f9a7f85c3b7c92",
+      "categories": [
+        "background",
+        "theme"
+      ]
+    },
+    {
+      "id": "dsh.pet.deepy.whale",
+      "name": "Deepy 小鲸鱼 · 桌宠",
+      "version": 1,
+      "author": "DSH-TUI / ccch1mneyyy",
+      "description": "Deepy 像素小鲸鱼陪伴插件。干活时敲代码，做完来个空翻，等你确认会举牌，闲置自动戴睡帽睡觉。支持打开「App 外显示」悬浮到桌面陪你干活。",
+      "url": "https://raw.githubusercontent.com/mionio233-collab/dsh-go-plugins/refs/heads/main/plugins/deepy-whale-pet.dshgo.json",
+      "sha256": "ec61613230ccfe7a681a596c1b3d271bc875722173442af533b221c8eae36c9d",
+      "categories": [
+        "pet"
+      ]
     },
     {
       "id": "community.dsh.pet",
       "name": "DSH Pet · 鲸鱼娘",
       "version": 1,
       "author": "zhu1090093659 / dsh-pet contributors",
-      "description": "dsh-pet 手机适配版。保留原版鲸鱼娘精灵图与帧时长，支持待机、工作、点击挥手及拖动记忆。当前未移植 Live2D、宠物工坊、喂食与亲密度系统。",
-      "url": "https://raw.githubusercontent.com/mionio233-collab/dsh-go-plugins/baee372fefb8957c4264fa9326db24c090f8ea4a/plugins/dsh-pet.dshgo.json",
-      "sha256": "09c59a6d50078c27c2f943f942f82c5c281a25fc073248c258a077d2d08001d5"
+      "description": "dsh-pet 手机适配版。保留原版鲸鱼娘精灵图与帧时长，支持待机、工作、互动、Live2D 模型导入、命名与尺寸、喂食亲密度及陪伴成长。",
+      "url": "https://raw.githubusercontent.com/mionio233-collab/dsh-go-plugins/refs/heads/main/plugins/dsh-pet.dshgo.json",
+      "sha256": "cae7da2f228a6a865066c7ef3c6ec36320ebaa8094361cb38c12fea1d1613ac6",
+      "categories": [
+        "pet"
+      ]
     },
     {
-      "id": "go.sample.mist",
-      "name": "雾蓝背景",
+      "id": "go.official.liquid.aurora",
+      "name": "极光液态玻璃 · Liquid Aurora",
       "version": 1,
-      "author": "DSH Go 示例",
-      "description": "适配浅色与深色模式的柔和聊天背景，可与宠物组合使用。",
-      "url": "https://raw.githubusercontent.com/mionio233-collab/dsh-go-plugins/baee372fefb8957c4264fa9326db24c090f8ea4a/plugins/example-background.dshgo.json",
-      "sha256": "94ee56fa5e23060b1253539fbfc87dc92b3d48a7300bf287f8c049df12387ac7"
+      "author": "DSHarness Go",
+      "description": "官方 schemaVersion 2 示例主题：自定义液态玻璃折射率、冰川磨砂度、青蓝/星辰边缘高光，并在输入栏上方注入常用开发快捷胶囊。",
+      "url": "https://raw.githubusercontent.com/mionio233-collab/dsh-go-plugins/refs/heads/main/plugins/liquid-aurora.dshgo.json",
+      "sha256": "841b0e1a7fe3bb03787402d09af8980b3ff2d7ff1e6ed07bcc6c7b0f4960f46b",
+      "categories": [
+        "glass",
+        "theme"
+      ]
     },
     {
-      "id": "go.sample.forest",
-      "name": "森林绿",
+      "id": "community.wallpaper.engine",
+      "name": "Wallpaper Engine · 深海鲸鱼",
       "version": 1,
-      "author": "DSH Go 示例",
-      "description": "为客户端添加森林绿色强调色，自动适配深色模式。",
-      "url": "https://raw.githubusercontent.com/mionio233-collab/dsh-go-plugins/baee372fefb8957c4264fa9326db24c090f8ea4a/plugins/example-theme.dshgo.json",
-      "sha256": "fd810a9f71eceee2e0a8aeb62168c1f06dbb27a66f21716f0aa1ece25a6c38e4"
+      "author": "elysia395 / contributors",
+      "description": "保留项目鲸鱼立绘与漂浮微光，并提供手机端动态媒体入口。可导入 MP4、WebM、GIF、动态 WebP 或离线 Web 壁纸 ZIP；SceneScript 与桌面 Application 类型会明确拒绝。",
+      "url": "https://raw.githubusercontent.com/mionio233-collab/dsh-go-plugins/refs/heads/main/plugins/wallpaper-engine.dshgo.json",
+      "sha256": "b51574c224a05ce9fdaa5b237297230e9d56fbf1e01ff6d8ed5a88cf511be8c6",
+      "categories": [
+        "background",
+        "theme"
+      ]
+    },
+    {
+      "id": "dsh.pet.whale.girl",
+      "name": "鲸娘 · 像素桌宠",
+      "version": 1,
+      "author": "DSH-TUI / ccch1mneyyy",
+      "description": "鲸娘全状态像素精灵插件。敲代码、完成撒花庆祝、等你确认举手提醒、闲置打盹睡觉，点击可触发互动与挠痒表情，支持「App 外显示」悬浮到桌面。",
+      "url": "https://raw.githubusercontent.com/mionio233-collab/dsh-go-plugins/refs/heads/main/plugins/whale-girl-pet.dshgo.json",
+      "sha256": "f3947325ce283b3ebdc9b4c54012140d822397d1baf7ce95851d2457a59a71c7",
+      "categories": [
+        "pet"
+      ]
     }
   ]
 }

@@ -69,13 +69,13 @@ Topic 自动生成，不是可上传任意文件的托管商店。**添加标签
 | `minAppVersion` | App versionCode；默认 10007，要求高于当前 App 时拒绝安装 |
 | `description` | 最长 2000 字符 |
 | `theme` | `lightAccent` 和 `darkAccent`，均为 `#RRGGBB`；替换客户端强调色，保留基础文字和控件配色 |
-| `background` | `lightColor`、`darkColor`、`opacity`（0–0.4）、可选 `imageBase64`；只改变聊天背景 |
+| `background` | `lightColor`、`darkColor`、`opacity`（0–0.4）、可选 `imageBase64` / `imageBase64Dark`、`motion`（`rain` / `bubbles` / `scan` / `drift`）和 `allowLocalMedia`；改变聊天背景和动态效果 |
 | `pet` | `idle`、`working`、`tapped` 各 1–16 个短文字/emoji 帧，每帧最长 16 个 UTF-16 单元；`sizeDp` 40–120、`frameMillis` 200–5000；可选 `imageBase64` |
 | `instructions` | 非空文本，最长 12000 字符；启用时单独确认，注入本机模型及本机定时任务，不注入远程电脑会话；不能新增工具权限 |
 
 至少声明一种扩展能力。可以组合，组合包启用时会停用任何有视觉功能冲突的其他包。多个技能包可共同启用，注入总量限制 24000 字符。
 
-`imageBase64` 是 PNG、JPEG 或 WebP 文件的裸 Base64，不带 `data:` 前缀，不支持 URL。编码最多 3 MB，图片每边不超过 4096 且总像素不超过 4,194,304。插件包最多 4 MB，最多安装 48 个包，安装数据与回退版本共用 32 MB 配额。静态图片与文字状态帧受支持。App 10008 起支持 pet.spriteSheet 精灵图以及 pet.showDeepSeekBalance；详见 [社区宠物适配](COMMUNITY-PETS.md)。GIF 与任意脚本不受支持。
+`imageBase64` 与 `imageBase64Dark` 是 PNG、JPEG 或 WebP 文件的裸 Base64，不带 `data:` 前缀，不支持 URL。两者均最多编码 3 MB，图片每边不超过 4096 且总像素不超过 4,194,304。插件包最多 4 MB，最多安装 48 个包，安装数据与回退版本共用 32 MB 配额。App 10009 起支持亮暗双背景、内置动态效果和用户本地导入 MP4/WebM/MOV、GIF、动态 WebP 或离线 Web 壁纸。Wallpaper Engine SceneScript/Application、远程脚本和任意不受控自动化仍不受支持；详见 [社区宠物适配](COMMUNITY-PETS.md)。
 
 ## 商城目录 v1
 

@@ -25,7 +25,7 @@ tracks = manifest['sprite2d']['tracks']
 package(pet_repo, 'a03fb5c8fbd5ecd3d09a97f227e3a8dd5b723787', 'dsh-pet.dshgo.json', {
     'id': 'community.dsh.pet', 'name': 'DSH Pet · 鲸鱼娘', 'author': 'zhu1090093659 / dsh-pet contributors',
     'sourceUrl': 'https://github.com/zhu1090093659/dsh-pet',
-    'description': 'dsh-pet 手机适配版。保留原版鲸鱼娘精灵图与帧时长，支持待机、工作、点击挥手及拖动记忆。当前未移植 Live2D、宠物工坊、喂食与亲密度系统。',
+    'description': 'dsh-pet 手机适配版。保留原版鲸鱼娘精灵图与帧时长，支持待机、工作、互动、Live2D 模型导入、命名与尺寸、喂食亲密度及陪伴成长。',
     'licenseNotice': '来源：zhu1090093659/dsh-pet @ a03fb5c8fbd5ecd3d09a97f227e3a8dd5b723787\n'
         'Android 适配：以原始精灵图及清单数据驱动原生绘制；图片字节未修改。非原作者官方 Android 发行版。\n'
         '上游 assets/whale/pet.json 将该图声明为 BSD-3-Clause，上游根 LICENSE 当前为 Apache-2.0，保留原始声明及许可证如下，不将素材重新许可。\n\n'
@@ -41,7 +41,7 @@ whale_repo = 'upstream-whale'
 package(whale_repo, '5247dd6813d6e4430728f39ccc63d43cda046022', 'balance-whale.dshgo.json', {
     'id': 'community.balance.whale', 'name': '小鲸鱼余额挂件', 'author': 'MeteorNOX / contributors',
     'sourceUrl': 'https://github.com/MeteorNOX/DeepSeek-Balance-Whale-Widget',
-    'description': 'DeepSeek Balance Whale Widget 手机适配版。原版鲸鱼娘、点击弹性反馈、拖动贴边与左侧翻转；读取手机配置的官方 DeepSeek API 余额，前台每分钟刷新。未移植桌面账本、逐轮费用、音效及自定义泡泡编辑器。',
+    'description': 'DeepSeek Balance Whale Widget 手机适配版。保留原版鲸鱼娘、点击反馈、拖动贴边与翻转；支持本机逐轮用量与费用估算、预算、余额观测账本、导出及官方 DeepSeek 余额刷新。',
     'licenseNotice': '来源：MeteorNOX/DeepSeek-Balance-Whale-Widget @ 5247dd6813d6e4430728f39ccc63d43cda046022\n'
         'Android 适配：原生界面及余额接口替代桌面宿主。DSniang1.png 字节未修改，仅用于运行此插件，不授予素材再许可。非原作者官方 Android 发行版。\n\n'
         + read(whale_repo, 'LICENSE') + '\n' + read(whale_repo, 'PROVENANCE.md'),
